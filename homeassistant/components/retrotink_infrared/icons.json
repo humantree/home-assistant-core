@@ -1,0 +1,156 @@
+{
+  "entity": {
+    "button": {
+      "adc": {
+        "default": "mdi:tune"
+      },
+      "auto_gain": {
+        "default": "mdi:image-auto-adjust"
+      },
+      "auto_phase": {
+        "default": "mdi:image-auto-adjust"
+      },
+      "aux_1": {
+        "default": "mdi:crop-free"
+      },
+      "aux_2": {
+        "default": "mdi:crop-free"
+      },
+      "aux_3": {
+        "default": "mdi:crop-free"
+      },
+      "aux_4": {
+        "default": "mdi:crop-free"
+      },
+      "aux_5": {
+        "default": "mdi:crop-free"
+      },
+      "aux_6": {
+        "default": "mdi:crop-free"
+      },
+      "aux_7": {
+        "default": "mdi:crop-free"
+      },
+      "aux_8": {
+        "default": "mdi:crop-free"
+      },
+      "back": {
+        "default": "mdi:keyboard-backspace"
+      },
+      "diag": {
+        "default": "mdi:magnify"
+      },
+      "down": {
+        "default": "mdi:arrow-down"
+      },
+      "enter": {
+        "default": "mdi:keyboard-return"
+      },
+      "input": {
+        "default": "mdi:import"
+      },
+      "left": {
+        "default": "mdi:arrow-left"
+      },
+      "menu": {
+        "default": "mdi:menu"
+      },
+      "out": {
+        "default": "mdi:export"
+      },
+      "play_pause": {
+        "default": "mdi:play-pause"
+      },
+      "power": {
+        "default": "mdi:power-standby"
+      },
+      "prof": {
+        "default": "mdi:list-box-outline"
+      },
+      "prof_01": {
+        "default": "mdi:keyboard-f1"
+      },
+      "prof_02": {
+        "default": "mdi:keyboard-f2"
+      },
+      "prof_03": {
+        "default": "mdi:keyboard-f3"
+      },
+      "prof_04": {
+        "default": "mdi:keyboard-f4"
+      },
+      "prof_05": {
+        "default": "mdi:keyboard-f5"
+      },
+      "prof_06": {
+        "default": "mdi:keyboard-f6"
+      },
+      "prof_07": {
+        "default": "mdi:keyboard-f7"
+      },
+      "prof_08": {
+        "default": "mdi:keyboard-f8"
+      },
+      "prof_09": {
+        "default": "mdi:keyboard-f9"
+      },
+      "prof_10": {
+        "default": "mdi:keyboard-f10"
+      },
+      "prof_11": {
+        "default": "mdi:keyboard-f11"
+      },
+      "prof_12": {
+        "default": "mdi:keyboard-f12"
+      },
+      "res_01": {
+        "default": "mdi:numeric-1-box-outline"
+      },
+      "res_02": {
+        "default": "mdi:numeric-2-box-outline"
+      },
+      "res_03": {
+        "default": "mdi:numeric-3-box-outline"
+      },
+      "res_04": {
+        "default": "mdi:numeric-4-box-outline"
+      },
+      "res_1080p": {
+        "default": "mdi:high-definition-box"
+      },
+      "res_1440p": {
+        "default": "mdi:monitor"
+      },
+      "res_480p": {
+        "default": "mdi:television-classic"
+      },
+      "res_4k": {
+        "default": "mdi:video-4k-box"
+      },
+      "right": {
+        "default": "mdi:arrow-right"
+      },
+      "safe": {
+        "default": "mdi:cog-refresh"
+      },
+      "scl": {
+        "default": "mdi:crop"
+      },
+      "sfx": {
+        "default": "mdi:image-edit"
+      },
+      "stat": {
+        "default": "mdi:chart-line-variant"
+      },
+      "sync_buf": {
+        "default": "mdi:image-sync"
+      },
+      "sync_gen": {
+        "default": "mdi:image-sync"
+      },
+      "up": {
+        "default": "mdi:arrow-up"
+      }
+    }
+  }
+}
