@@ -718,6 +718,7 @@ FLOWS = {
         "renault",
         "renson",
         "reolink",
+        "retrotink_infrared",
         "rfxtrx",
         "rhasspy",
         "ridwell",

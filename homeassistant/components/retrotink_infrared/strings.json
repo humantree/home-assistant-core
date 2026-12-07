@@ -1,0 +1,182 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_device%]",
+      "no_infrared_emitters": "[%key:component::infrared::common::no_infrared_emitters%]"
+    },
+    "step": {
+      "reconfigure": {
+        "data": {
+          "infrared_entity_id": "[%key:component::infrared::common::infrared_entity_id%]"
+        },
+        "data_description": {
+          "infrared_entity_id": "[%key:component::infrared::common::infrared_entity_id_description%]"
+        },
+        "description": "Change the infrared emitter used to control your RetroTINK.",
+        "title": "Reconfigure RetroTINK"
+      },
+      "user": {
+        "data": {
+          "infrared_entity_id": "[%key:component::infrared::common::infrared_entity_id%]"
+        },
+        "data_description": {
+          "infrared_entity_id": "[%key:component::infrared::common::infrared_entity_id_description%]"
+        }
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "adc": {
+        "name": "ADC"
+      },
+      "auto_gain": {
+        "name": "Auto gain"
+      },
+      "auto_phase": {
+        "name": "Auto phase"
+      },
+      "aux_1": {
+        "name": "Aux 1"
+      },
+      "aux_2": {
+        "name": "Aux 2"
+      },
+      "aux_3": {
+        "name": "Aux 3"
+      },
+      "aux_4": {
+        "name": "Aux 4"
+      },
+      "aux_5": {
+        "name": "Aux 5"
+      },
+      "aux_6": {
+        "name": "Aux 6"
+      },
+      "aux_7": {
+        "name": "Aux 7"
+      },
+      "aux_8": {
+        "name": "Aux 8"
+      },
+      "back": {
+        "name": "[%key:common::entity::button::back::name%]"
+      },
+      "diag": {
+        "name": "Diagnostic"
+      },
+      "down": {
+        "name": "[%key:common::entity::button::down::name%]"
+      },
+      "enter": {
+        "name": "Enter"
+      },
+      "input": {
+        "name": "[%key:common::entity::button::input::name%]"
+      },
+      "left": {
+        "name": "[%key:common::entity::button::left::name%]"
+      },
+      "menu": {
+        "name": "[%key:common::entity::button::menu::name%]"
+      },
+      "out": {
+        "name": "Output"
+      },
+      "play_pause": {
+        "name": "Pause"
+      },
+      "power": {
+        "name": "[%key:common::entity::button::power::name%]"
+      },
+      "prof": {
+        "name": "Profiles"
+      },
+      "prof_01": {
+        "name": "Profile 1"
+      },
+      "prof_02": {
+        "name": "Profile 2"
+      },
+      "prof_03": {
+        "name": "Profile 3"
+      },
+      "prof_04": {
+        "name": "Profile 4"
+      },
+      "prof_05": {
+        "name": "Profile 5"
+      },
+      "prof_06": {
+        "name": "Profile 6"
+      },
+      "prof_07": {
+        "name": "Profile 7"
+      },
+      "prof_08": {
+        "name": "Profile 8"
+      },
+      "prof_09": {
+        "name": "Profile 9"
+      },
+      "prof_10": {
+        "name": "Profile 10"
+      },
+      "prof_11": {
+        "name": "Profile 11"
+      },
+      "prof_12": {
+        "name": "Profile 12"
+      },
+      "res_01": {
+        "name": "Res 1"
+      },
+      "res_02": {
+        "name": "Res 2"
+      },
+      "res_03": {
+        "name": "Res 3"
+      },
+      "res_04": {
+        "name": "Res 4"
+      },
+      "res_1080p": {
+        "name": "1080p"
+      },
+      "res_1440p": {
+        "name": "1440p"
+      },
+      "res_480p": {
+        "name": "480p"
+      },
+      "res_4k": {
+        "name": "4K"
+      },
+      "right": {
+        "name": "[%key:common::entity::button::right::name%]"
+      },
+      "safe": {
+        "name": "Safe"
+      },
+      "scl": {
+        "name": "Scaling/cropping"
+      },
+      "sfx": {
+        "name": "Processing/effects"
+      },
+      "stat": {
+        "name": "Status"
+      },
+      "sync_buf": {
+        "name": "Sync lock - Gen lock"
+      },
+      "sync_gen": {
+        "name": "Sync lock - Triple buffer"
+      },
+      "up": {
+        "name": "[%key:common::entity::button::up::name%]"
+      }
+    }
+  }
+}

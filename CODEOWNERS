@@ -1686,6 +1686,8 @@ AGENTS.md @home-assistant/core
 /homeassistant/components/repetier/ @ShadowBr0ther
 /homeassistant/components/rest_command/ @jpbede
 /tests/components/rest_command/ @jpbede
+/homeassistant/components/retrotink_infrared/ @humantree
+/tests/components/retrotink_infrared/ @humantree
 /homeassistant/components/rflink/ @javicalle
 /tests/components/rflink/ @javicalle
 /homeassistant/components/rfxtrx/ @danielhiversen @elupus @RobBie1221
